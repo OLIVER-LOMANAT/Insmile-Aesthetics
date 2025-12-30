@@ -1,1 +1,33 @@
 @import "tailwindcss";
+
+/* Link underline base */
+.link-underline {
+  @apply relative overflow-hidden no-underline;
+}
+
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: #A6A6A6;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+/* Hover underline with heartbeat animation */
+.link-underline:hover::after {
+  width: 100%;
+  animation: heartbeat116 1.5s ease-in-out 0.3s infinite;
+}
+
+/* Heartbeat keyframes */
+@keyframes heartbeat116 {
+  0%, 100% {
+    width: 100%;
+  }
+  50% {
+    width: 60%;
+  }
+}
