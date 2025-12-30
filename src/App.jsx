@@ -1,9 +1,16 @@
+import { Route, Routes } from "react-router-dom"
+import HomePage from "./components/HomePage"
+
 function App() {
 
   return (
     <>
       <div>
-        <p className='text-blue-600'>Blue</p>
+      <Routes>
+        <Route path="/" element={<HomePage />}>
+    
+        </Route>
+      </Routes>
       </div>
     </>
   )
